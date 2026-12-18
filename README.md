@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hello, I'm CalmRobin43 🧠
 
-<!--
-**CalmRobin43/CalmRobin43** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded systems developer. Make it work, make it right, make it fast.
 
-Here are some ideas to get you started:
+> Howdy — Network engineer · Python & Flask · learning Ukrainian & Norwegian · kernel hacking & drums
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Java` · `Python & Flask` · `Zig` · `Python, Go & Rust` · `Rust & WebAssembly`
+
+### These days
+
+- 🔨 Building a tiny web service
+- 📍 Around The Hague
+- 📚 Learning Perl and C++
+
+### Who am I
+
+- 💬 Ask me about type systems
+- 🔭 Currently building a self-hosted dashboard
+
+### On my radar
+
+- distributed systems
+- testing
+
+### Spoken languages
+
+- Native Malay, learning Spanish
+
+### Fun fact
+
+- ⚡ I still keep a TODO.txt.
+
+### When I'm not coding
+
+- Loves chess
+- Collecting hobbies faster than time
